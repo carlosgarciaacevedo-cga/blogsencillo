@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Mi Blog Personal</title>
+</head>
+<body>
+    <header>
+        <h1>Mi Blog Personal - Carlos Garcia Acevedo</h1>
+        <button id="toggle-theme">Cambiar tema</button>
+        <button id="menu-btn">☰ Menú</button>
+        <nav id="menu" class="hidden">
+            <ul>
+                <li><a href="#entrada1">Entrada 1</a></li>
+                <li><a href="#entrada2">Entrada 2</a></li>
+                <li><a href="#entrada3">Entrada 3</a></li>
+                <li><a href="#comentarios">Comentarios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="tabla-contenidos">
+            <h2>Tabla de Contenidos</h2>
+            <table>
+                <tr><th>Entrada</th><th>Resumen</th></tr>
+                <tr><td><a href="#entrada1">Entrada 1</a></td><td>Inicio del blog</td></tr>
+                <tr><td><a href="#entrada2">Entrada 2</a></td><td>Aprendiendo HTML y CSS</td></tr>
+                <tr><td><a href="#entrada3">Entrada 3</a></td><td>Agregando JavaScript</td></tr>
+            </table>
+        </section>
+
+        <article id="entrada1">
+            <h2>Entrada 1: Inicio del Blog</h2>
+            <img src="cadiz-catedral.jpg" alt="Imagen de la entrada 1"/>
+            <p>Esta es mi primera entrada del blog donde explico cómo inicio este proyecto.</p>
+        </article>
+
+        <article id="entrada2">
+            <h2>Entrada 2: Aprendiendo HTML y CSS</h2>
+            <img src="carlosv.jpeg" alt="Imagen de la entrada 2"/>
+            <p>Hoy estuve aprendiendo a estructurar páginas web y darles estilo.</p>
+        </article>
+
+        <article id="entrada3">
+            <h2>Entrada 3: Agregando JavaScript</h2>
+            <img src="essaouira.jpg" alt="Imagen de la entrada 3"/>
+            <p>Aquí aprendí a dar interactividad a mi sitio usando JavaScript.</p>
+        </article>
+
+        <section id="comentarios">
+            <h2>Deja tu comentario</h2>
+            <form id="comment-form">
+                <input type="text" id="nombre" placeholder="Tu nombre" required>
+                <textarea id="mensaje" placeholder="Escribe tu comentario..." required></textarea>
+                <button type="submit">Publicar</button>
+            </form>
+            <div id="lista-comentarios"></div>
+        </section>
+    </main>
+
+    <button id="top-btn">↑</button>
+
+    <footer>
+        <p>Creado por Carlos Garcia Acevedo - 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
